@@ -51,8 +51,8 @@ The goal of this project is to create a calm, knowledgeable partner for the barn
 
 1.  **Clone the Repository**
     ```bash
-    git clone [https://github.com/yourusername/goat-manager.git](https://github.com/yourusername/goat-manager.git)
-    cd goat-manager
+    git clone [https://github.com/Herdingnomad/GoatManager.git](https://github.com/Herdingnomad/GoatManager.git)
+    cd goatmanager
     ```
 
 2.  **Install Dependencies**
